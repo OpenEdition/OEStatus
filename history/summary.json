@@ -6,12 +6,12 @@
     "slug": "open-edition",
     "status": "down",
     "uptime": "99.73%",
-    "uptimeDay": "98.64%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.19%",
+    "uptimeDay": "88.18%",
+    "uptimeWeek": "98.31%",
+    "uptimeMonth": "99.61%",
+    "uptimeYear": "99.17%",
     "time": 1119,
-    "timeDay": 960,
+    "timeDay": 1025,
     "timeWeek": 1022,
     "timeMonth": 1087,
     "timeYear": 1115,
@@ -46,7 +46,7 @@
       "2026-10-07": 27,
       "2026-10-17": 42,
       "2026-11-02": 376,
-      "2026-12-17": 20
+      "2026-12-17": 170
     }
   },
   {
@@ -55,16 +55,16 @@
     "icon": "https://static-origin.openedition.org/journals/images/favicon.png",
     "slug": "open-edition-journals",
     "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "98.89%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.23%",
+    "uptime": "99.73%",
+    "uptimeDay": "88.44%",
+    "uptimeWeek": "98.35%",
+    "uptimeMonth": "99.62%",
+    "uptimeYear": "99.21%",
     "time": 1045,
-    "timeDay": 792,
+    "timeDay": 865,
     "timeWeek": 922,
-    "timeMonth": 965,
-    "timeYear": 1042,
+    "timeMonth": 964,
+    "timeYear": 1041,
     "dailyMinutesDown": {
       "2026-01-20": 45,
       "2026-02-13": 200,
@@ -96,7 +96,7 @@
       "2026-10-07": 22,
       "2026-10-17": 37,
       "2026-11-02": 372,
-      "2026-12-17": 16
+      "2026-12-17": 166
     }
   },
   {
@@ -106,14 +106,14 @@
     "slug": "open-edition-books",
     "status": "down",
     "uptime": "99.71%",
-    "uptimeDay": "99.15%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.39%",
+    "uptimeDay": "88.69%",
+    "uptimeWeek": "98.38%",
+    "uptimeMonth": "99.63%",
+    "uptimeYear": "99.36%",
     "time": 1459,
-    "timeDay": 1168,
+    "timeDay": 1268,
     "timeWeek": 1682,
-    "timeMonth": 1477,
+    "timeMonth": 1480,
     "timeYear": 1459,
     "dailyMinutesDown": {
       "2026-01-22": 97,
@@ -142,7 +142,7 @@
       "2026-10-22": 606,
       "2026-10-21": 528,
       "2026-11-02": 367,
-      "2026-12-17": 12
+      "2026-12-17": 163
     }
   },
   {
@@ -151,15 +151,15 @@
     "icon": "https://hypotheses.org/wp-content/cleo-commons/images/favicon.png",
     "slug": "hypotheses",
     "status": "down",
-    "uptime": "99.66%",
-    "uptimeDay": "99.41%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.65%",
+    "uptime": "99.65%",
+    "uptimeDay": "88.95%",
+    "uptimeWeek": "98.42%",
+    "uptimeMonth": "99.64%",
+    "uptimeYear": "99.62%",
     "time": 1100,
-    "timeDay": 940,
+    "timeDay": 1031,
     "timeWeek": 974,
-    "timeMonth": 1068,
+    "timeMonth": 1070,
     "timeYear": 1095,
     "dailyMinutesDown": {
       "2026-02-26": 15,
@@ -181,7 +181,7 @@
       "2026-09-17": 125,
       "2026-10-17": 27,
       "2026-11-02": 362,
-      "2026-12-17": 8
+      "2026-12-17": 159
     }
   },
   {
@@ -191,15 +191,15 @@
     "slug": "calenda",
     "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.28%",
+    "uptimeDay": "89.20%",
+    "uptimeWeek": "98.46%",
+    "uptimeMonth": "99.65%",
+    "uptimeYear": "99.25%",
     "time": 1118,
-    "timeDay": 859,
+    "timeDay": 903,
     "timeWeek": 916,
-    "timeMonth": 1100,
-    "timeYear": 1119,
+    "timeMonth": 1101,
+    "timeYear": 1118,
     "dailyMinutesDown": {
       "2026-02-13": 60,
       "2026-02-12": 1440,
@@ -225,7 +225,7 @@
       "2026-09-17": 121,
       "2026-10-17": 23,
       "2026-11-02": 357,
-      "2026-12-17": 5
+      "2026-12-17": 155
     }
   }
 ]
