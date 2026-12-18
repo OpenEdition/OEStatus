@@ -4,16 +4,16 @@
     "url": "https://www.openedition.org",
     "icon": "https://www.openedition.org/favicon.png",
     "slug": "open-edition",
-    "status": "down",
+    "status": "up",
     "uptime": "99.73%",
-    "uptimeDay": "88.18%",
-    "uptimeWeek": "98.31%",
-    "uptimeMonth": "99.61%",
-    "uptimeYear": "99.17%",
+    "uptimeDay": "87.25%",
+    "uptimeWeek": "98.18%",
+    "uptimeMonth": "99.58%",
+    "uptimeYear": "99.16%",
     "time": 1119,
-    "timeDay": 1025,
-    "timeWeek": 1022,
-    "timeMonth": 1087,
+    "timeDay": 1101,
+    "timeWeek": 1043,
+    "timeMonth": 1090,
     "timeYear": 1115,
     "dailyMinutesDown": {
       "2026-02-13": 200,
@@ -46,7 +46,7 @@
       "2026-10-07": 27,
       "2026-10-17": 42,
       "2026-11-02": 376,
-      "2026-12-17": 170
+      "2026-12-17": 184
     }
   },
   {
@@ -54,15 +54,15 @@
     "url": "https://journals.openedition.org",
     "icon": "https://static-origin.openedition.org/journals/images/favicon.png",
     "slug": "open-edition-journals",
-    "status": "down",
+    "status": "up",
     "uptime": "99.73%",
-    "uptimeDay": "88.44%",
-    "uptimeWeek": "98.35%",
-    "uptimeMonth": "99.62%",
-    "uptimeYear": "99.21%",
+    "uptimeDay": "87.59%",
+    "uptimeWeek": "98.23%",
+    "uptimeMonth": "99.59%",
+    "uptimeYear": "99.20%",
     "time": 1045,
-    "timeDay": 865,
-    "timeWeek": 922,
+    "timeDay": 886,
+    "timeWeek": 924,
     "timeMonth": 964,
     "timeYear": 1041,
     "dailyMinutesDown": {
@@ -96,7 +96,7 @@
       "2026-10-07": 22,
       "2026-10-17": 37,
       "2026-11-02": 372,
-      "2026-12-17": 166
+      "2026-12-17": 179
     }
   },
   {
@@ -104,16 +104,16 @@
     "url": "https://books.openedition.org",
     "icon": "https://static.openedition.org/books/images/favicon.ico",
     "slug": "open-edition-books",
-    "status": "down",
+    "status": "up",
     "uptime": "99.71%",
-    "uptimeDay": "88.69%",
-    "uptimeWeek": "98.38%",
-    "uptimeMonth": "99.63%",
+    "uptimeDay": "87.93%",
+    "uptimeWeek": "98.28%",
+    "uptimeMonth": "99.60%",
     "uptimeYear": "99.36%",
     "time": 1459,
-    "timeDay": 1268,
-    "timeWeek": 1682,
-    "timeMonth": 1480,
+    "timeDay": 1393,
+    "timeWeek": 1688,
+    "timeMonth": 1484,
     "timeYear": 1459,
     "dailyMinutesDown": {
       "2026-01-22": 97,
@@ -142,7 +142,7 @@
       "2026-10-22": 606,
       "2026-10-21": 528,
       "2026-11-02": 367,
-      "2026-12-17": 163
+      "2026-12-17": 174
     }
   },
   {
@@ -150,16 +150,16 @@
     "url": "https://hypotheses.org",
     "icon": "https://hypotheses.org/wp-content/cleo-commons/images/favicon.png",
     "slug": "hypotheses",
-    "status": "down",
+    "status": "up",
     "uptime": "99.65%",
-    "uptimeDay": "88.95%",
-    "uptimeWeek": "98.42%",
-    "uptimeMonth": "99.64%",
+    "uptimeDay": "88.26%",
+    "uptimeWeek": "98.32%",
+    "uptimeMonth": "99.61%",
     "uptimeYear": "99.62%",
     "time": 1100,
-    "timeDay": 1031,
-    "timeWeek": 974,
-    "timeMonth": 1070,
+    "timeDay": 1125,
+    "timeWeek": 1005,
+    "timeMonth": 1075,
     "timeYear": 1095,
     "dailyMinutesDown": {
       "2026-02-26": 15,
@@ -181,7 +181,7 @@
       "2026-09-17": 125,
       "2026-10-17": 27,
       "2026-11-02": 362,
-      "2026-12-17": 159
+      "2026-12-17": 169
     }
   },
   {
@@ -189,16 +189,16 @@
     "url": "https://calenda.org",
     "icon": "https://calenda.org/favicon.ico",
     "slug": "calenda",
-    "status": "down",
+    "status": "up",
     "uptime": "99.68%",
-    "uptimeDay": "89.20%",
-    "uptimeWeek": "98.46%",
-    "uptimeMonth": "99.65%",
+    "uptimeDay": "88.60%",
+    "uptimeWeek": "98.37%",
+    "uptimeMonth": "99.63%",
     "uptimeYear": "99.25%",
     "time": 1118,
-    "timeDay": 903,
-    "timeWeek": 916,
-    "timeMonth": 1101,
+    "timeDay": 972,
+    "timeWeek": 935,
+    "timeMonth": 1102,
     "timeYear": 1118,
     "dailyMinutesDown": {
       "2026-02-13": 60,
@@ -225,7 +225,7 @@
       "2026-09-17": 121,
       "2026-10-17": 23,
       "2026-11-02": 357,
-      "2026-12-17": 155
+      "2026-12-17": 164
     }
   }
 ]
